@@ -41,7 +41,7 @@ https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css
 https://cdn.jsdelivr.net/gh/sun-typeface/SUITE@2/fonts/variable/woff2/SUITE-Variable.css
 
 4. 배포 주소
-
+https://eoleolpro.github.io/portfolio/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형AI(ChatGPT, Claude, Gemini, Copilot 등)를 사용하지 않고 직접 작성했습니다.
