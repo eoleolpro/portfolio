@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>최지원의 portfolio</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUITE@2/fonts/variable/woff2/SUITE-Variable.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+
+</head>
+<body>
+    <header id="header">
+     <nav class="navbar">
+            <div class="logo">CHOI JIWON</div>
+
+            <button class="hamburger" type="button" aria-label="메뉴 열기 및 닫기" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="menu">
+                <li><a href="#about">소개</a></li>
+                <li><a href="#skills">기술</a></li>
+                <li><a href="#projects">프로젝트</a></li>
+                <li><a href="#contact">연락처</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="slider">
+                <div class="a">
+                    <img src="images/rabbit-banner.png" alt="봄날 사과밭의 토끼 배너">
+                </div>
+                <div class="b">
+                    <h2>Choi Jiwon</h2>
+                    <p>기획과 개발을 연결하는 미래의 개발PM입니다.</p>
+                </div>
+                <div class="c">
+                    <h2>Choi Jiwon</h2>
+                    <p>새로운 가능성을 탐색하고 아이디어를 현실로 구현합니다.</p>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="proflie-card">
+                <div class="profile-title">
+                    PERSONAL PROFILE
+                </div>
+                <div class="profile-content">
+                    <img src="images/rabbit-profile.png" alt="프로필 사진">
+                    <div>
+                        <p><strong>이름:</strong> 최지원</p>
+                        <p><strong>나이:</strong> 20세</p>
+                        <p><strong>학력:</strong> 성신여자대학교 창의융합학부 자유</p>
+                        <p><strong>희망직무:</strong> 개발PM</p>
+                        <p><strong>MBTI:</strong> ENTJ</p>
+                    </div>
+                </div>
+                <div class ="profile-bottom">
+                    Choi Jiwon's Portfolio
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Skills&Tools</h2>
+            <p class="skills-sub">활용 가능한 기술과 도구</p>
+            <div class="skills-box">
+                <div class="skill">
+                    <div class="circle frontend">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>React</p>
+                </div>
+                <div class="skill">
+                    <div class="circle programming">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3>Programming</h3>
+                    <p>Python</p>
+                    <p>C++</p>
+                </div>
+                <div class="skill">
+                    <div class="circle design">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Figma</p>
+                    <p>Photoshop</p>
+                </div>
+                <div class="skill">
+                    <div class="circle devtools">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3>Dev Tools</h3>
+                    <p>GitHub</p>
+                    <p>VS Code</p>
+                    <p>Unity</p>
+                    <p>Ren'Py</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p class="projects-sub">대학교 1학년 시기에 만들어 온 결과물</p>
+            <div class="project-tabs">
+                <button class="tab active" data-category="all">전체</button>
+                <button class="tab" data-category="development">개발</button>
+                <button class="tab" data-category="design">서비스디자인</button>
+            </div>
+            <div class="projects-box">
+                <div class="project project1" data-category="development">
+                    <img src="images/project1.png" alt="새내기ON 웹사이트">
+                    <h3>새내기ON</h3>
+                    <p>대학 신입생의 학교생활 적응을 돕는 웹서비스입니다.</p>
+                    <p class="project-role">기획 • 프론트엔드 개발</p>
+                    <p class="project-award">2026 컴퓨터공학과 SW 경진대회 금상</p>
+                </div>
+                <div class="project project2" data-category="development">
+                    <img src="images/project2.png" alt="K-MEME HUNTERS 게임">
+                    <h3>K-MEME HUNTERS</h3>
+                    <p>한국의 콘텐츠 밈을 활용한 AI 과의존 예방 교육 게임입니다.</p>
+                    <p class="project-role">PM • 게임 개발</p>
+                    <p class="project-award">창의융합학부 학술제 3등</p>
+                </div>
+                <div class="project project3" data-category="design">
+                    <img src="images/project3.png" alt="LUMI 플랫폼">
+                    <h3>LUMI</h3>
+                    <p>성인 발달장애인의 뷰티 활동을 돕는 숏폼 플랫폼입니다.</p>
+                    <p class="project-role">서비스 기획 • UI/UX 디자인</p>
+                    <p class="project-award">대구국제디자인어워드 출품</p>
+                </div>
+                <div class="project project4" data-category="design">
+                    <img src="images/project4.png" alt="WHEELCOME 서비스">
+                    <h3>WHEELCOME</h3>
+                    <p>휠체어 이용자를 위한 침수 상황 시 재난 및 긴급 도움 서비스입니다.</p>
+                    <p class="project-role">서비스 기획 • 개발</p>
+                    <p class="project-award">서비스디자인공학과 해커톤 최우수상</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p class="contact-sub">협업 관련 문의는 이메일 또는 디엠으로 부탁드립니다.</p>
+            <div class="contact-box">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eoleol0117@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div class="contact-info">
+                        <h3>Email</h3>
+                        <p>eoleol0117@gmail.com</p>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/d1won.log/" target="_blank" rel="noopener noreferrer" class="contact-card instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                    <div class="contact-info">
+                        <h3>Instagram</h3>
+                        <p>@d1won.log</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>CHOI JIWON</h3>
+        <p>&copy; 2026 Choi Jiwon. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
